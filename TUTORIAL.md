@@ -1,105 +1,99 @@
-# GGrain v1.0 // Quickstart Tutorial: Building Your First 4-Bar Song
+# GGrain v2.0 // Quickstart Tutorial: Building Your First 4-Bar Song
 
-In **GGrain v1.0**, **`2:SONG/SEQ`** (`SELECT + D-Pad Left`) combines an LSDJ-style **Song Chain Matrix** on the left with a **16-Step Vertical Sequencer** on the right:
-- **Left Panel (`SONG CHAIN`):** 4 tracks (**`T1`–`T4`**) arranged across **8 bars (`01`–`08`)**. Each cell holds a pattern number (`01`–`08`) or `--` (silent bar).
-- **Right Panel (`STEPS`):** 16 vertical steps (`01`–`16`) for the selected bar and track, showing **Note**, **Instrument (`I01`–`I08`)**, **Slice/Pos**, and **Level** bars.
-- **Dual Playback Modes:** Press **`START`** (`Enter`) to **Loop** the current bar infinitely while editing (`LOOP`), or **`R1 + START`** (`W + Enter`) to play the **Full Song Chain** (`SONG`) from bar `01` through your arranged bars.
+In **GGrain v2.0**, everything is organized around a **7-room cross map** controlled with **`SELECT + D-Pad`** (PC: `RShift` or `Backspace` + Arrows):
 
-Follow this button-by-button walkthrough to build a complete **4-bar electronic groove** (Kick + Minor Acid Bassline + Off-beat Hi-Hat + Snare) directly on your R36S (PC keyboard equivalents are shown in brackets).
+- **`CENTER` (SONG):** 4-track LSDJ-style Song Matrix (`T1`–`T4`, rows `00`–`1F`).
+- **`DX` (Right — TRK):** Split-screen **Chain** (left) + **Phrase** (right, 16 steps).
+- **`DX-DX` (Right ×2 — INS):** Instrument Studio (`I01`–`I08`) & 4 LSDJ FX Tiles.
+- **`SX` (Left — SMP):** WAV Sample Browser, Trim Start/End, Auto-Trim, Normalize & USB Mic Recorder.
+- **`SX-SX` (Left ×2 — OSC):** Mini-VST Oscillator (Wave, PW, Sub, FM, Pitch Env, LP Filter, Drive).
+- **`UP` (SYS):** BPM, Swing, 8 Project Slots, Rename, 4-Color Theme Editor, Reset & Exit.
+- **`DOWN` (MST):** Live 4-Track Mixer, Offline Mastering (WAV Export) & MIDI Export/Import.
 
----
+> **Tip:** Press **`SELECT + Y`** (`RShift + S` on PC) at any time to open the built-in **Shortcuts Guide**.
 
-## Step 1: Shape Your Instruments (`3:INSTRUMENT` & `2B:SYNTH LAB`)
-
-GGrain boots directly into **`2:SONG/SEQ`** with 8 shared instrument slots (`I01`–`I08`) pre-loaded and calibrated to `C4`:
-- **`I01`:** `OSC:KICK` | **`I02`:** `OSC:SNARE` | **`I03`:** `OSC:HAT` | **`I04`:** `OSC:SAW` | **`I05`:** `OSC:SQR` | **`I06`:** `OSC:SUB` | **`I07`–`I08`:** `WAV`
-
-1. **Shape the Bass Sound on `I04`:**
-   - Press **`SELECT + D-Pad Right`** (`Backspace + Right`) to open **`3:INSTRUMENT`**.
-   - Press **`R1`** (`W`) 3 times to select slot **`I04`** (`OSC:SAW`).
-   - Verify row **`ROOT / SCALE`** is set to **`C4 / MINOR`** (all notes programmed with `I04` will stay in key automatically).
-   - Press **`D-Pad Down`** to highlight **`FILTER LP/HP`**, then press **`D-Pad Left`** 4 times to dial in a warm Low-Pass filter (**`LP 32%`**). Hold **`A + D-Pad Right`** (`Z + Right`) 3 times to add filter resonance (**`RES 30%`**).
-2. *(Optional)* **Design a Custom Kick or Bass in `2B:SYNTH LAB`:**
-   - Press **`SELECT + D-Pad Left`** twice (`Backspace + Left` x2) to enter **`2B:SYNTH LAB`**.
-   - Press **`Y`** (`S`) to load a starter preset (e.g. `808 KICK PUNCH` or `ACID SAW BASS`), sculpt it with the D-Pad or Analog Sticks, and press **`X`** (`A`) to bounce it to `.wav` and auto-load it into your active instrument slot.
-3. Return to **`2:SONG/SEQ`** with **`SELECT + D-Pad Left`** (`Backspace + Left`).
+Follow this button-by-button walkthrough to build a complete **4-bar electronic groove** (Kick + Minor Bassline + Off-beat Hi-Hat + Arpeggio) directly on your R36S *(PC keyboard equivalents are shown in brackets)*.
 
 ---
 
-## Step 2: Program 2 Kick Variations on `T1` (`2:SONG/SEQ`)
+## Step 1: Start a Clean Project (`UP`)
 
-When GGrain starts, **`Bar 01`** already has **`PAT 01`** assigned across `T1`–`T4`, and your cursor is on **`T1`**, **`STEP 01`**.
+On the very first boot, GGrain loads a demo groove so you can test audio immediately. Let's clear it to build your own track from scratch:
 
-1. **Start Bar Loop Playback:**
-   - Press **`START`** (`Enter`). The top bar switches from `HOLD` to **`LOOP`**, looping the 16 steps of `Bar 01` so you hear every edit immediately.
-2. **Program `PAT 01` (Steady 4/4 Kick using `I01`):**
-   - On **`STEP 01`**, tap **`A`** (`Z`) to turn the kick `ON` (note `C4`, instrument `I01`).
-   - Press **`D-Pad Down`** 4 times to **`STEP 05`** -> tap **`A`** (`Z`).
-   - Press **`D-Pad Down`** 4 times to **`STEP 09`** -> tap **`A`** (`Z`).
-   - Press **`D-Pad Down`** 4 times to **`STEP 13`** -> tap **`A`** (`Z`).
-3. **Clone `PAT 01` into `PAT 02` for a Bar-4 Turnaround Fill:**
-   - Press **`D-Pad Left`** to move focus to the left **Song Chain Matrix** (`Bar 01`, `T1`).
-   - Press **`D-Pad Down`** 3 times to highlight **`Bar 04`** (currently `--`).
-   - Hold **`A + D-Pad Up`** (`Z + Up`) once to assign **`01`**, then press **`X`** (`A`) to **Clone** `PAT 01` into **`PAT 02`** (focus automatically jumps back to the right-hand step editor on `Bar 04`).
-   - Press **`D-Pad Up`** once from `STEP 01` to wrap straight to **`STEP 16`**, and tap **`A`** (`Z`) to add the double-kick turnaround hit.
+1. Press **`SELECT + Up`** (`RShift + Up`) to open **`UP` (SYSTEM MENU)**.
+2. Press **`D-Pad Down`** to highlight **`RESET PROJECT`**.
+3. Press **`A`** (`Z`) twice to confirm and clear the project.
+4. *(Optional)* Highlight **`TEMPO (BPM)`** and use **`Left / Right`** to set your tempo (e.g., `124 BPM`).
+5. Press **`SELECT + Down`** to return to **`CENTER` (SONG)**.
 
 ---
 
-## Step 3: Program a Minor Bassline on `T2` (`2:SONG/SEQ`)
+## Step 2: Create a 4/4 Kick & Fill on `T1` (`CENTER` -> `DX`)
 
-1. Press **`D-Pad Left`** to return to the Song Matrix, press **`D-Pad Up`** 3 times back to **`Bar 01`**, and press **`R1`** (`W`) once to select **`T2`**.
-2. Press **`D-Pad Right`** to enter **`STEPS`** for `T2` (`PAT 01`):
-   - **Step `01` (Root `C3` with `I04`):** Hold **`A + D-Pad Right`** (`Z + Right`) 2 times so `INST` changes from `I02` to **`I04`** (`OSC:SAW`). Then hold **`A + L1 + D-Pad Down`** (`Z + Q + Down`) once to drop the pitch 1 octave from `C4` to **`C3`**.
-   - **Step `04` (`C3`):** Press **`D-Pad Down`** 3 times to `STEP 04` and tap **`A`** (`Z`). Thanks to **Smart Inheritance**, it automatically uses `I04` and `C3`.
-   - **Step `07` (`C3`):** Press **`D-Pad Down`** 3 times to `STEP 07` and tap **`A`** (`Z`).
-   - **Step `11` (Fifth `G3`):** Press **`D-Pad Down`** 4 times to `STEP 11`, tap **`A`** (`Z`), then hold **`A + D-Pad Up`** (`Z + Up`) 4 times in the `MINOR` scale (`C3 -> D3 -> D#3 -> F3 -> G3`).
-   - **Step `14` (Ghost Note `C3`):** Press **`D-Pad Down`** 3 times to `STEP 14`, tap **`A`** (`Z`), press **`A + L1 + D-Pad Down`** (`Z + Q + Down`) to return to **`C3`**, and hold **`A + R1 + D-Pad Left`** (`Z + W + Left`) 4 times to lower its **Level** bar to `60%`.
-3. **Create an Octave-Lift Variation (`PAT 02`) for Bars 3 & 4:**
-   - Press **`D-Pad Left`** to focus the Song Matrix (`Bar 01`, `T2`), press **`D-Pad Down`** twice to **`Bar 03`**, press **`A + D-Pad Up`** (`Z + Up`) to set `01`, and press **`X`** (`A`) to clone it into **`PAT 02`**.
-   - On **`STEP 11`** (still highlighted!), hold **`A + L1 + D-Pad Up`** (`Z + Q + Up`) once to lift `G3` up an octave to **`G4`**.
+GGrain comes with 8 ready-to-use default instruments (`I01 KICK`, `I02 SNARE`, `I03 HAT`, `I04 CLAP`, `I05 PULSE`, `I06 SAW`, `I07 TRI`, `I08 SUB`).
 
----
-
-## Step 4: Program Off-Beat Hi-Hats (`T3`) & Snare (`T4`)
-
-1. **Off-Beat Hi-Hat on `T3`:**
-   - Press **`R1`** (`W`) to switch to **`T3`** (defaults to **`I03`** = `OSC:HAT`).
-   - Activate steps **`03`**, **`07`**, **`11`**, and **`15`** by tapping **`A`** (`Z`) on each.
-   - *(Tip)* Hold **`A + R1 + D-Pad Left/Right`** (`Z + W + Left/Right`) on steps `03` and `11` to lower their **Level** slightly for a natural shuffle feel.
-2. **Backbeat Snare on `T4`:**
-   - Press **`R1`** (`W`) to switch to **`T4`** (defaults to **`I02`** = `OSC:SNARE`).
-   - Move to **`STEP 05`** -> tap **`A`** (`Z`), then move to **`STEP 13`** -> tap **`A`** (`Z`).
+1. In **`CENTER`**, make sure your cursor is on **`T1`**, row **`00`**.
+2. **Double-tap `A`** (`Z` twice quickly): this creates a brand-new Chain **`C00`** already linked to Phrase **`P00`**.
+3. Press **`SELECT + Right`** to jump straight into **`DX` (PHRASE `P00`)**.
+4. **Program a 4/4 Kick (`I01 KICK`):**
+   - On step **`00`**, tap **`A`** (`Z`) to place a note (`C-4`, `I01 KICK`).
+   - Move down to step **`04`** -> tap **`A`**.
+   - Move down to step **`08`** -> tap **`A`**.
+   - Move down to step **`0C`** -> tap **`A`**.
+5. **Create a fill variation for Bar 4 without leaving `DX`:**
+   - Press **`R2`** (`2` on PC) to move down to Song row **`01`** -> press **`A`** to assign **`C00`**.
+   - Press **`R2`** to row **`02`** -> press **`A`** to assign **`C00`**.
+   - Press **`R2`** to row **`03`** -> press **`X`** (`A` on PC) to **clone** `C00` into a new Chain, or double-tap **`A`** for a new Chain.
+   - Enter its Phrase (`Y` or `Right`), go to step **`0E`** (step 14) and tap **`A`** to add a turnaround kick.
 
 ---
 
-## Step 5: Arrange the 4-Bar Song Chain (`2:SONG/SEQ` Left Matrix)
+## Step 3: Program a Minor Bassline on `T2` (`DX`)
 
-Press **`D-Pad Left`** to focus the **Song Chain Matrix** on the left and arrange Bars **`01`–`04`** across all 4 tracks:
-
-| Bar | `T1` (Kick) | `T2` (Bass) | `T3` (Hi-Hat) | `T4` (Snare) | Musical Role |
-| :--- | :---: | :---: | :---: | :---: | :--- |
-| **`01`** | `01` | `01` | `--` | `--` | Intro (Kick + Low Bass) |
-| **`02`** | `01` | `01` | `01` | `01` | Drums Drop In |
-| **`03`** | `01` | `02` | `01` | `01` | Bass Octave Lift |
-| **`04`** | `02` | `02` | `01` | `01` | Kick Turnaround Fill |
-
-- Use **`A + D-Pad Up/Down`** (`Z + Up/Down`) to set pattern numbers (`01` or `02`), and **`B`** (`X`) to clear a cell to `--` (mute `T3` and `T4` on `Bar 01` for the intro).
-- Leave **`Bar 05`** as `-- -- -- --` so the Song Chain loops cleanly after 4 bars.
+1. Press **`R1`** (`W`) to switch to **`T2`**, and press **`L2`** (`1`) until the header shows **`R00`** (Song row `00`).
+2. **Double-tap `A`** (`Z` twice) to create a new Chain & Phrase on `T2`.
+3. Press **`Y`** (`S`) to focus the **PHRASE** pane:
+   - On step **`00`**, hold **`A + Right`** (`Z + Right`) until the instrument column shows **`I08 SUB`**.
+   - Hold **`A + L1 + Down`** (`Z + Q + Down`) twice to drop the note two octaves to **`C-2`**.
+   - Move to step **`03`**, tap **`A`**, then hold **`A + Up`** 3 times to set **`D#2`**.
+   - Move to step **`06`**, tap **`A`** -> set **`C-2`**.
+   - Move to step **`0A`**, tap **`A`** -> hold **`A + Up`** 7 times to set **`G-2`** (the fifth).
+4. Use **`R2`** (`2`) to copy/assign this bass Chain across rows `01`, `02`, and `03` (or press **`X`** to clone it and transpose it up in the `CHAIN` pane using **`A + Left/Right`** on the `TSP` column).
 
 ---
 
-## Step 6: Full Song Playback, Live Jam & LSDJ Save
+## Step 4: Add Off-Beat Hi-Hats on `T3` & Arpeggio FX on `T4`
 
-1. **Launch Full Song Mode:**
-   - Move the cursor back up to **`Bar 01`** and press **`R1 + START`** (`W + Enter`).
-   - The top status badge changes to **`SONG`**: all 4 tracks play Bars `01` -> `02` -> `03` -> `04` in sync and loop back to `Bar 01`.
-2. **Live Analog Stick Performance:**
-   - Move the **Left Stick** (`X/Y`) to sweep **Filter Cutoff & Resonance** on the active track.
-   - Move the **Right Stick** (`X/Y`) to perform live **Slice Scrubbing & Pitch Bends**.
-   - Press **`SELECT + B`** (`Backspace + X`) at any time to mute/unmute tracks on the fly.
-3. **Master Polish (`4:MASTERING`):**
-   - Press **`SELECT + D-Pad Down`** (`Backspace + Down`) to open **`4:MASTERING`**, tweak **Stereo Chorus**, **Space Reverb**, **Tape Saturator**, and **Master Compressor**, or press **`X`** (`A`) to A/B Bypass the entire rack.
-4. **Name & Save Your Song (`1:PROJECT`):**
-   - Press **`SELECT + D-Pad Up`** (`Backspace + Up`) to open **`1:PROJECT`**.
-   - Highlight **`02. PROJECT NAME`**, press **`A`** (`Z`) to open the **LSDJ-style character grid**, spell a title (e.g. `FIRST_SONG`), and press **`START`** (`Enter`) to confirm.
-   - Highlight **`04. SAVE PROJECT`** and press **`A`** (`Z`) to save the complete project to **Slot `01`** (or export a stereo `.wav` via **`07. EXPORT MASTER WAV`**).
+1. **Hi-Hats on `T3`:**
+   - Press **`R1`** (`W`) to switch to **`T3`**, return to **`R00`** with **`L2`**, and **double-tap `A`** to create a new Chain/Phrase.
+   - Enter `PHRASE` (`Y`), place notes on steps **`02`**, **`06`**, **`0A`**, and **`0E`**, and set their instrument to **`I03 HAT`** (`A + Left/Right`).
+   - *Tip:* Leave row `00` empty on `T3` if you want the hi-hats to drop in on Bar 2 (`R01`–`R03`).
+2. **Chiptune Arpeggio on `T4`:**
+   - Press **`R1`** (`W`) to switch to **`T4`**, create a Phrase, and place a note on step **`00`** using **`I05 PULSE`**.
+   - Press **`D-Pad Right`** 3 times to highlight the **`FX`** column.
+   - Hold **`A + Up`** (`Z + Up`) to select **`ARP`**. It defaults to **`ARP 37`** (a minor chord arpeggio: `+0 / +3 / +7` semitones).
+
+---
+
+## Step 5: Sculpt Your Sounds (`DX-DX`, `SX-SX`, `SX`)
+
+- **Instrument Studio & FX Tiles (`SELECT + Right` from `DX` -> `DX-DX`):**
+  - Switch between `I01`–`I08` with **`L1 / R1`** (`Q / W`).
+  - Adjust **`VOLUME`**, **`DECAY`**, **`PITCH`**, and **`ROOT NOTE`** on the left, or press **`Y`** (`S`) to toggle the 4 **LSDJ FX Tiles** (`ARP`, `VIB`, `BND`, `PIT`, `CUT`, `RET`, `DLY`) on the right. Press **`X`** (`A`) to audition.
+- **Mini-VST Oscillator (`SX-SX`):**
+  - Navigate left twice from `CENTER` to design custom synths (`WAVE`, `FM`, `SUB`, `PITCH ENV`, `LP CUTOFF`, `DRIVE`) and export them as `.wav` with **`Y`**.
+- **Sampler & WAV Browser (`SX`):**
+  - Navigate left once from `CENTER` to load `.wav` files from `samples/`, trim `START`/`END`, run **Auto-Trim / Normalize**, or record via USB Mic (`X`).
+
+---
+
+## Step 6: Play, Mix, Save & Export (`CENTER`, `DOWN`, `UP`)
+
+- **Play your Song:** Press **`START`** (`Enter`). *(From `DX`, `START` loops the current row; hold **`R1 + START`** to force full Song playback).*
+- **Live Mute:** Press **`L3`** or **`SELECT + B`** anytime to mute/unmute the active track.
+- **Mix & Export (`SELECT + Down` from `CENTER` -> `DOWN`):**
+  - Balance track faders (`T1`–`T4` + `MST`) with **`A + Up/Down`**, mute with **`X`**, solo with **`Y`**.
+  - Press **`L1 / R1`** to switch to **MASTERING & MIDI**: tweak **`SATURATOR`**, **`REVERB MIX`**, **`COMPRESSOR`**, and **`EXPORT LOOPS`**, then press **`A`** on **`EXPORT WAV`** or **`EXPORT MIDI`** to render your song into `projects/`.
+- **Save & Resume (`UP`):**
+  - Open **`UP` (SYSTEM MENU)** -> **`PROJECT SLOT`** -> use **`Left / Right`** to pick a slot (`01`–`08`), **`Y`** to rename your track, and **`X`** to save.
+  - When you exit with **`SELECT + START`** (or **`SELECT + FN`**), GGrain automatically saves **`projects/autosave.json`** and resumes right where you left off on the next boot.
